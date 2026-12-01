@@ -1,0 +1,28 @@
+<!doctype html> 
+<html lang="id"> 
+<head> 
+<meta charset="utf-8"> 
+<meta name="viewport" content="width=device-width,initial-scale=1"> 
+<title>ElectroMart</title> 
+<link rel="stylesheet" href="style.css"> 
+</head> 
+<body> 
+<header><h1>ElectroMart</h1><p>Marketplace elektronik</p></header> 
+<main> 
+  <section class="filters"> 
+    <input id="q" placeholder="Cari produk" aria-label="Cari produk"> 
+    <select id="category" aria-label="Kategori"> 
+      <option value="">Semua kategori</option> 
+      <option>Laptop</option><option>Smartphone</option> 
+      <option>TV</option><option>Audio</option><option>Kamera</option> 
+    </select> 
+    <button id="search">Cari</button> 
+  </section> 
+  <p id="info"></p><section id="products"></section> 
+  <nav><button id="prev">Sebelumnya</button> 
+    <button id="next">Berikutnya</button></nav> 
+  <h2>Keranjang</h2><section id="cart"></section> 
+  <p id="message" role="status"></p> 
+</main> 
+<script src="app.js"></script> 
+</body></html> 
